@@ -33,7 +33,7 @@ class FilePatternExistsRuleTest extends Specification {
         violations.size() == 0
     }
 
-    def 'File pattern does not exists'() {
+    def 'File pattern does not exist'() {
         given:
         Rule rule = new FilePatternExistsRule()
         rule.path = 'src/main/mule/v*/health.xml'
